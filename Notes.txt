@@ -1,0 +1,12 @@
+1. Open a blank Excel workbook and then go to the Data tab, and then get data from a folder (using this, we can get multiple files, and if any new file is added here, we can get it).
+2. Click on the from folder, and then you just have to select the folder don't go into it, select it, and then it will automatically show all the files in the folder, and then transform the data
+3. Right-click on the file and then add it as a new query, and then double-click on the file
+4. Difference between distinct and unique
+5. Now that all three tables are joined, clean the data:- 
+	5.1 Delete the product description, as we don't want it here.
+	5.2 Using a merge query (not as new, just a merge query), join the orders and products table using the 		      product ID
+6. Choose option, Close and load data, to the table, also check the box that adds to the data model
+7. Now in sheet1, create a pivot table, go to insert, and then go to pivot table, and from that choose from data model
+8. Create a connection between the table, go to Power Pivot, and then go to Manage, and then go to Data Diagram View
+9. Solve the questions now
+10. To apply colour to the whole, go to the page layout
